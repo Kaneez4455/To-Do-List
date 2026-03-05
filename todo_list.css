@@ -1,0 +1,91 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: blueviolet;
+  color: var(--text);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 180px;
+  width: 500px;
+  margin: 120px auto 0 auto;
+}
+.stats-container {
+  border: 2px solid rgb(43, 8, 77);
+  padding: 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 40px;
+
+}
+.details {
+  width: 100%;
+}
+#numbers {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(212, 106, 212);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 30px;
+  font-weight: bold;
+
+
+}
+#progressBar {
+  width: 100%;
+  height: 10px;
+  background-color: rgb(163, 120, 207);
+  border: 5px;
+  margin-top: 20px;
+  border-radius: 10px;
+
+}
+#progress {
+  width: 0%;
+  height: 10px;
+  background-color: rgb(43, 8, 77);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+
+}
+form {
+  margin-top: 60px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+input {
+  flex: 1;
+  padding: 10px;
+  background-color:  rgb(163, 120, 207);
+  border: 1px solid rgb(43, 8, 77);
+  border-radius: 10px;
+  outline: none;
+  font-size: 20px;
+
+
+}
+button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(212, 106, 212);
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+}
